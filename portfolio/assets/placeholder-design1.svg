@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs>
+    <linearGradient id="bg7" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fff5f7"/>
+      <stop offset="100%" style="stop-color:#f0f4ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg7)"/>
+  <!-- 海报布局模拟 -->
+  <rect x="130" y="40" width="340" height="370" rx="16" fill="#fff" stroke="#f0e0e0"/>
+  <!-- 标题区域 -->
+  <rect x="160" y="70" width="280" height="60" rx="10" fill="#f8c8dc" opacity="0.2"/>
+  <rect x="180" y="82" width="160" height="10" rx="5" fill="#f0a0bf" opacity="0.5"/>
+  <rect x="180" y="100" width="120" height="8" rx="4" fill="#f0a0bf" opacity="0.3"/>
+  <!-- 图形元素 -->
+  <circle cx="300" cy="210" r="60" fill="#a8d8ea" opacity="0.15"/>
+  <circle cx="300" cy="210" r="40" fill="#a8d8ea" opacity="0.2"/>
+  <circle cx="300" cy="210" r="20" fill="#a8d8ea" opacity="0.3"/>
+  <!-- 底部信息 -->
+  <rect x="180" y="300" width="240" height="8" rx="4" fill="#ddd"/>
+  <rect x="200" y="320" width="180" height="6" rx="3" fill="#eee"/>
+  <rect x="220" y="340" width="160" height="6" rx="3" fill="#eee"/>
+  <!-- 装饰 -->
+  <rect x="160" y="370" width="60" height="20" rx="10" fill="#c5e8b0" opacity="0.3"/>
+  <rect x="380" y="370" width="60" height="20" rx="10" fill="#a8d8ea" opacity="0.3"/>
+  <text x="300" y="430" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f0a0bf" opacity="0.5">设计 · 活动海报</text>
+</svg>

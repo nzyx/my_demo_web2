@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs>
+    <linearGradient id="bg6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f5f0ff"/>
+      <stop offset="100%" style="stop-color:#f0f7fa"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg6)"/>
+  <!-- 内容矩阵图 -->
+  <rect x="50" y="60" width="500" height="300" rx="12" fill="#fff" stroke="#e8e8e8"/>
+  <!-- 中心 -->
+  <circle cx="300" cy="210" r="50" fill="#a8d8ea" opacity="0.15"/>
+  <circle cx="300" cy="210" r="35" fill="#a8d8ea" opacity="0.2"/>
+  <text x="300" y="207" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#999">内容</text>
+  <text x="300" y="222" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#999">矩阵</text>
+  <!-- 节点 -->
+  <circle cx="180" cy="130" r="25" fill="#f8c8dc" opacity="0.2"/>
+  <text x="180" y="133" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#999">选题</text>
+  <line x1="200" y1="145" x2="270" y2="190" stroke="#ddd" stroke-width="1"/>
+  <circle cx="420" cy="130" r="25" fill="#c5e8b0" opacity="0.2"/>
+  <text x="420" y="133" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#999">排期</text>
+  <line x1="400" y1="145" x2="330" y2="190" stroke="#ddd" stroke-width="1"/>
+  <circle cx="180" cy="290" r="25" fill="#a8d8ea" opacity="0.2"/>
+  <text x="180" y="293" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#999">排版</text>
+  <line x1="200" y1="275" x2="270" y2="230" stroke="#ddd" stroke-width="1"/>
+  <circle cx="420" cy="290" r="25" fill="#f8c8dc" opacity="0.2"/>
+  <text x="420" y="293" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#999">分发</text>
+  <line x1="400" y1="275" x2="330" y2="230" stroke="#ddd" stroke-width="1"/>
+  <circle cx="100" cy="210" r="20" fill="#c5e8b0" opacity="0.15"/>
+  <text x="100" y="213" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#999">数据</text>
+  <line x1="120" y1="210" x2="250" y2="210" stroke="#ddd" stroke-width="1"/>
+  <circle cx="500" cy="210" r="20" fill="#a8d8ea" opacity="0.15"/>
+  <text x="500" y="213" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#999">优化</text>
+  <line x1="480" y1="210" x2="350" y2="210" stroke="#ddd" stroke-width="1"/>
+  <text x="300" y="420" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#7ec8d8" opacity="0.5">策划 · 内容矩阵</text>
+</svg>
